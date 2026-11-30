@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Onda EQ</string>
+    <string name="status_on">Activado</string>
+    <string name="status_off">Desactivado</string>
+    <string name="bass">Graves</string>
+    <string name="bass_desc">Refuerzo suave de frecuencias bajas</string>
+    <string name="limiter">Protección contra distorsión</string>
+    <string name="reset">Restablecer</string>
+    <string name="keep_global">Mantener global</string>
+    <string name="keep_global_desc">Aplica el ecualizador a todo el audio del sistema y lo reconecta al cambiar de app o reproductor.</string>
+    <string name="notif_channel">Ecualizador</string>
+    <string name="notif_text">Ecualizador activo</string>
+</resources>

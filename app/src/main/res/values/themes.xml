@@ -1,0 +1,4 @@
+<resources>
+    <!-- Material 3. Los colores dinámicos (Material You) se aplican desde App.kt en Android 12+ -->
+    <style name="Theme.Onda" parent="Theme.Material3.DayNight.NoActionBar" />
+</resources>
